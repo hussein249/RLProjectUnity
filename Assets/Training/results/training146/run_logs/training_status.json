@@ -1,0 +1,29 @@
+{
+    "PlayerAgent": {
+        "checkpoints": [
+            {
+                "steps": 348586,
+                "file_path": "results\\training146\\PlayerAgent\\PlayerAgent-348586.onnx",
+                "reward": null,
+                "creation_time": 1765975551.918725,
+                "auxillary_file_paths": [
+                    "results\\training146\\PlayerAgent\\PlayerAgent-348586.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 348586,
+            "file_path": "results\\training146\\PlayerAgent.onnx",
+            "reward": null,
+            "creation_time": 1765975551.918725,
+            "auxillary_file_paths": [
+                "results\\training146\\PlayerAgent\\PlayerAgent-348586.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.28.0",
+        "torch_version": "1.7.1+cu110"
+    }
+}

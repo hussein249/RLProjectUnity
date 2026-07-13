@@ -3,7 +3,7 @@
 
 ## Unity Scene
 
-![Scene](screenshots/02-scene-editor.png)
+![Scene]
 
 The Unity Scene displaying the reinforcement learning environment.
 
@@ -11,7 +11,7 @@ The Unity Scene displaying the reinforcement learning environment.
 
 ## Agent Training
 
-![Training](screenshots/03-gameplay-running.png)
+![Training]
 
 The reinforcement learning agent navigating the environment during training.
 
@@ -19,7 +19,7 @@ The reinforcement learning agent navigating the environment during training.
 
 ## Environment Configuration
 
-![Inspector](screenshots/04-environment-inspector.png)
+![Inspector]
 
 Environment configuration inside the Unity Inspector.
 
@@ -27,6 +27,6 @@ Environment configuration inside the Unity Inspector.
 
 ## Project Setup
 
-![Hub](screenshots/01-project-overview.png)
+![Hub]
 
 Unity Hub showing the project and Unity version.
